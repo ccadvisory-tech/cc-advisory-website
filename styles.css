@@ -64,3 +64,5 @@
 .step-icon>img:not(.drop-icon-image){display:block;width:60px;height:60px;object-fit:contain}
 .contact-line .contact-icon>img:not(.drop-icon-image){display:block;width:38px;height:32px;object-fit:contain}
 @media(max-width:760px){.hero:not(.has-custom-banner){background-image:linear-gradient(90deg,rgba(255,255,255,.98),rgba(255,255,255,.87) 67%,rgba(255,255,255,.18)),url('assets/Modern%20Teal%20Glass%20Office%20Facade.png');background-position:left top,right center;background-size:cover,cover}}
+.brand-name{color:#092341}
+.brand-name small{color:#454b52}
