@@ -23,7 +23,7 @@ const iconGroups = [
   ['benefit', '.why-list article > span'],
   ['contact', '.contact-icon'],
 ];
-const iconStorageKey = 'cc-advisory-icon-overrides-v1';
+const iconStorageKey = 'cc-advisory-icon-overrides-v2';
 let savedIcons = {};
 let activeIcon = null;
 const iconFilePicker = document.createElement('input');
